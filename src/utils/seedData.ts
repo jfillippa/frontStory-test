@@ -1,0 +1,58 @@
+import type { Campaign } from '../types/campaign';
+
+export const SEED_CAMPAIGNS: Campaign[] = [
+  {
+    id: '1',
+    name: 'Brand Awareness Q1',
+    startDate: '2026-01-01',
+    endDate: '2026-03-31',
+    clicks: 8900,
+    cost: 5000,
+    revenue: 4200,
+  },
+  {
+    id: '2',
+    name: 'Product Launch — Beta',
+    startDate: '2026-02-10',
+    endDate: '2026-04-10',
+    clicks: 21000,
+    cost: 7800,
+    revenue: 15300,
+  },
+  {
+    id: '3',
+    name: 'Spring Promo',
+    startDate: '2026-04-15',
+    endDate: '2026-05-05',
+    clicks: 12400,
+    cost: 3200,
+    revenue: 8750,
+  },
+  {
+    id: '4',
+    name: 'Retargeting Wave',
+    startDate: '2026-04-20',
+    endDate: '2026-05-03',
+    clicks: 5600,
+    cost: 1200,
+    revenue: 3900,
+  },
+  {
+    id: '5',
+    name: 'Summer Sale 2026',
+    startDate: '2026-05-01',
+    endDate: '2026-06-30',
+    clicks: 0,
+    cost: 4500,
+    revenue: 0,
+  },
+  {
+    id: '6',
+    name: 'Black Friday Push',
+    startDate: '2026-11-27',
+    endDate: '2026-11-30',
+    clicks: 0,
+    cost: 12000,
+    revenue: 0,
+  },
+];
